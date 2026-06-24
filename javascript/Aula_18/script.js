@@ -10,6 +10,6 @@ function verificaAprovacao()
     }
     else {
         document.getElementById("resultado").innerHTML = "Aluno(a) Reprovado(a)!";
-        alert("Aluno(a) Reprovado(a)!");
+        alert("Aluno(a) Reprovado(a)!!");
     }
 }
