@@ -1,0 +1,33 @@
+header {
+    font-size: 18px;
+    text-align: center;
+    background-color: aquamarine;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    background-color: #ccc;
+
+}
+
+section {
+    text-align: center;
+}
+
+input {
+    border-radius: 6px;
+    
+}
+
+button {
+    border-radius: 6px;
+    background-color: rgb(82, 182, 241);
+}
+
+#resultado {
+    color: rgb(170, 43, 180);
+}
