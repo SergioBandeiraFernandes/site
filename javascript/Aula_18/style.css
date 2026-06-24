@@ -5,12 +5,14 @@ header {
     margin: 0;
     padding: 0;
     margin-bottom: 20px;
+    opacity: 0.8;
 }
 
 body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 14px;
     background-color: #ccc;
+    margin: 0;
 
 }
 
