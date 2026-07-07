@@ -1,0 +1,62 @@
+.container  {
+    background-color: rgb(109, 215, 86);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 10px;
+    width: 90px;
+    height: 500px;
+    display: flex;
+    flex-direction: row; 
+    /* flex-direction: ROW - serve para deixar as caixa alinhadas da esquerda p/ direita (no CSS já vem por padrão essa opção); 
+    /* flex-direction: ROW-REVERSE - serve para deixar as caixa alinhadas da direita p/ esquerda; 
+    /* flex-direction: COLUMN - serve para deixar as caixa alinhadas na VERTICAL de cima p/ baixo; 
+    /* flex-direction: COLUMN-REVERSA - serve para deixar as caixa alinhadas NA VERTICAL de baixo p/ cima.*/ 
+    
+    /*justify-content: center;*/
+    /* justify-content: FLEX-START - Por padrão já vem essa opção no CSS. As caixas nas suas posições ficam no inicio do fluxo, dependendo de como está o flex-direction*/
+    /* justify-content: FLEX-END - As caixas nas suas posições ficam para o final do fluxo, nesse caso vai depender do flex-direction. */
+    /* justify-content: CENTER - Centraliza as caixas no container*/
+    /* justify-content: SPACE-BETWEEN - divide as caixas de forma uniforme entre os espaços do container*/
+    /* justify-content: SPACE-AROUND - divide as caixas de forma a deixar espaços padrão entre elas no container*/
+    
+    align-items: stretch;
+    /* align-items - CENTER - deixa as caixas no meio do container*/
+    /* align-items - FLEX-START - deixa as caixas no no topo do container*/
+    /* align-items - FLEX-END - deixa as caixas no no final do container*/
+    
+    flex-wrap: wrap;
+    /* flex-wrap: NOWRAP - não deixe que as caixas passem para a linha de baixo caso elas não tem espaço suficiente na mesma linha, fazendo com que elas (caixas) fiquem flexiveis (mudem de tamanho)*/
+    /* flex-wrap: WRAP - Cada caixa ocupa uma linha diferente, ou seja, elas quebram a linha caso não haja espaço suficiente no container.*/
+    align-content: flex-start;
+    /*align-content - funciona somente quando está sendo usado a flex-wrap:WRAP, ela serve para alinha os itens quando houver quebra de linha*/
+    /*align-content: CENTER - alinha os itens no centro*/
+    /*align-content: FLEX-START - alinha os itens no topo*/
+    /*align-content: FLEX-END - alinha os itens no final*/
+
+    gap: 30px;
+    /* gap - define os espaçamentos entre as caixas*/
+}
+
+.box {
+    height: 50px;
+    width: 50px;
+    border: 3px solid black;
+    border-radius: 10px;
+}
+
+#box1 {
+    background-color: rgb(68, 68, 247);
+    flex-grow: 1;
+    /* flex-grow serve para deixar as caixas com tamanhos diferentes de acordo com seu container*/
+}
+
+#box2 {
+    background-color: rgb(186, 23, 78);
+    flex-grow: 3;
+    /* flex-grow serve para deixar as caixas com tamanhos diferentes de acordo com seu container*/
+}
+
+#box3 {
+    background-color: rgb(228, 222, 35);
+    flex-grow: 1;
+    /* flex-grow serve para deixar as caixas com tamanhos diferentes de acordo com seu container*/
+}

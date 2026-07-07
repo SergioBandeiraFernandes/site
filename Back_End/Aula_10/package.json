@@ -1,0 +1,26 @@
+{
+  "name": "aula_10",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx tsx --import dotenv/config app_express/teste.ts"
+  },
+  "dependencies": {
+    "boostrap": "^2.0.0",
+    "dotenv": "^17.4.2",
+    "dotenv-safe": "^9.1.0",
+    "express": "^5.2.1",
+    "mysql2": "^3.22.5",
+    "pug": "^3.0.4",
+    "sequelize": "^6.37.8"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "typescript": "^6.0.3"
+  }
+}

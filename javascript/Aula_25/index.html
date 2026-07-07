@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Pedido de Pizza</h1>
+    <label for="nome">Digite seu nome:</label><input type="text" id="nome">
+    <label for="pedido">Selecione a pizza</label>
+    <select id="pedido">
+        <option value="">Selecione</option>
+        <option value="1">Pizza de Calabresa</option>
+        <option value="2">Pizza de Quatro Queijos</option>
+        <option value="3">Pizza de Frango com Catupiry</option>
+        <option value="4">Pizza de Chocolate</option>
+    </select>
+    <button onclick="enviarPedido()">Enviar Pedido</button>
+    <button onclick="limparCampos()">Limpar Campos</button>
+    <p id="mensagem"></p>
+</body>
+</html>

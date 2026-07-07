@@ -1,0 +1,34 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #814a4a;
+}
+
+.tabuleiro{
+display: grid;
+grid-template-columns: repeat(3, 100px);
+gap: 10px;
+}
+
+.celula{
+    display: flex;
+    border-radius: 4px;
+    background-color: #0eac29;
+    width: 100px;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+    font-size: 46px;
+    cursor: pointer;
+}
+
+#botao-reiniciar{
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 4px;
+    background-color: #34ada9;
+    color: white;
+}

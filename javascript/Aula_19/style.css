@@ -1,0 +1,29 @@
+body {
+    background-color:rgb(13, 14, 13);
+}
+
+h1 {
+    font-size: 20px;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 20px;
+    background-color: rgb(64, 165, 199);
+    color: blueviolet;
+}
+
+input {
+    text-align: center;
+    border-radius: 6px;
+    font-size: 12px;
+    color: blue;
+}
+
+button {
+    background-color: chocolate;
+    border-radius: 6px;
+    color: black;
+}
+
+p {
+    color: aqua;
+}
